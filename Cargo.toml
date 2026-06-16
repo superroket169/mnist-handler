@@ -1,0 +1,15 @@
+[package]
+name = "mnist-handler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mnist = { version = "0.6.0", features = ["download"] }
+rand = "0.8"
+filuplex = { path = "../filuplex/" } # { git = "https://github.com/superroket169/filuplex" }
+serde = { version = "1", features = ["derive"] }
+bincode = "1"
+vulkano = "0.35.1"
+vulkano-shaders = "0.35.0"
+rustyline = "14.0"
+crossterm = "0.27"
